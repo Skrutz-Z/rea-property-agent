@@ -1,0 +1,41 @@
+id,address,city,price,beds,baths,sqft,school_rating,commute_min
+1,660 Example Street,Oakvale,315000,2,2.5,766,9.1,58
+2,550 Example Street,Harbor Point,475000,4,1,1580,4.1,45
+3,779 Example Street,Harbor Point,395000,4,1.5,1352,8.2,35
+4,989 Example Street,Oakvale,583000,4,3,1632,7.0,15
+5,847 Example Street,Riverside,293000,3,1,996,8.9,9
+6,361 Example Street,Mill Creek,534000,4,2.5,1400,4.9,50
+7,250 Example Street,Riverside,176000,1,1.5,390,5.3,59
+8,497 Example Street,Mill Creek,486000,5,1.5,1695,6.0,17
+9,987 Example Street,Mill Creek,619000,5,3,1910,6.3,39
+10,105 Example Street,Harbor Point,387000,4,2.5,1456,4.0,12
+11,237 Example Street,Oakvale,862000,5,3,2030,9.9,15
+12,366 Example Street,Oakvale,247000,2,2,830,8.6,27
+13,955 Example Street,Harbor Point,204000,2,2.5,686,6.2,51
+14,683 Example Street,Harbor Point,156000,1,2.5,416,9.5,18
+15,512 Example Street,Mill Creek,752000,5,1.5,1655,9.6,23
+16,834 Example Street,Mill Creek,221000,2,2.5,802,4.3,26
+17,45 Example Street,Mill Creek,147000,1,1.5,363,5.0,12
+18,164 Example Street,Mill Creek,566000,3,1,1236,5.5,49
+19,227 Example Street,Oakvale,520000,5,1.5,1955,9.3,46
+20,879 Example Street,Mill Creek,608000,4,2,1568,4.8,45
+21,20 Example Street,Mill Creek,447000,3,1.5,1041,9.7,9
+22,265 Example Street,Mill Creek,403000,3,2,1215,8.1,56
+23,416 Example Street,Riverside,202000,2,1.5,694,4.2,36
+24,681 Example Street,Oakvale,306000,2,1.5,678,5.8,28
+25,646 Example Street,Harbor Point,716000,4,1.5,1572,5.1,32
+26,785 Example Street,Riverside,356000,2,3,840,8.3,63
+27,895 Example Street,Riverside,114000,1,2.5,331,8.6,19
+28,629 Example Street,Oakvale,342000,2,1,724,5.5,17
+29,832 Example Street,Mill Creek,484000,3,3,1101,4.6,46
+30,341 Example Street,Oakvale,154000,1,2,395,8.2,41
+31,844 Example Street,Oakvale,485000,5,1.5,1770,6.1,28
+32,677 Example Street,Riverside,619000,4,2.5,1372,7.0,9
+33,408 Example Street,Mill Creek,583000,4,1,1560,5.4,11
+34,731 Example Street,Mill Creek,421000,4,2.5,1340,6.7,23
+35,243 Example Street,Riverside,503000,4,1,1516,6.9,39
+36,808 Example Street,Mill Creek,557000,3,3,1221,8.0,62
+37,278 Example Street,Harbor Point,923000,5,2.5,2095,9.5,32
+38,546 Example Street,Riverside,421000,3,1.5,1224,5.9,27
+39,189 Example Street,Riverside,390000,4,3,1392,5.8,32
+40,180 Example Street,Mill Creek,656000,4,1.5,1372,8.1,31
